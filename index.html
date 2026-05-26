@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>【安澤健康守護】幫心愛的相機調好焦距：陪你一起啟動雙眼放鬆術，找回職場的清晰視界</title>
+    <!-- 引入 Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- 引入 Google Fonts (Noto Sans TC) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <!-- 引入 FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- 引入 MathJax 處理 LaTeX 數學及科學符號 -->
+    <script>
+        window.MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']]
+            }
+        };
+    </script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Noto Sans TC"', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            DEFAULT: '#2a5599', // 搭配安澤LOGO的深藍色
+                            light: '#f0fdf4', // 柔和溫暖的淡草綠色背景 (象徵眼睛放鬆與自然)
+                            accent: '#10b981' // 護眼綠/健康調
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #f0fdf4; /* 柔和淡草綠色 */
+            background-image: radial-gradient(#bbf7d0 1px, transparent 1px);
+            background-size: 24px 24px;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.97);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+        .gradient-text {
+            background: linear-gradient(135deg, #2a5599, #10b981);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        @media print {
+            body { background: white; }
+            .glass-card { box-shadow: none; border: none; max-width: 100%; margin: 0; padding: 0; }
+            @page { margin: 0.5cm 0.7cm; size: A4 portrait; }
+            .no-print { display: none; }
+            /* 強制列印時內文字體至少 14pt，並縮減空隙以保證 A4 一頁 */
+            p, .print-text-large { font-size: 14pt !important; line-height: 1.4 !important; }
+            h3 { font-size: 15pt !important; }
+            h2 { font-size: 16pt !important; }
+            .text-xs { font-size: 10pt !important; }
+            .print-py-none { padding-top: 0px !important; padding-bottom: 0px !important; }
+            .print-my-small { margin-top: 3px !important; margin-bottom: 3px !important; }
+            .print-gap-small { gap: 8px !important; }
+            .print-p-small { padding: 8px !important; }
+        }
+    </style>
+</head>
+<body class="text-gray-800 antialiased min-h-screen py-3 px-4 md:px-8">
+
+    <!-- 主容器 -->
+    <div class="max-w-4xl mx-auto glass-card rounded-3xl shadow-xl overflow-hidden">
+        
+        <!-- 頂部/標題區 -->
+        <header class="bg-white px-6 py-4 md:py-6 border-b-4 border-brand text-center relative print-py-none">
+            <!-- 裝飾背景 -->
+            <div class="absolute top-0 left-0 w-full h-full overflow-hidden opacity-10 pointer-events-none">
+                <i class="fa-solid fa-eye absolute -right-10 -top-10 text-9xl text-brand"></i>
+                <i class="fa-solid fa-camera absolute left-5 bottom-5 text-6xl text-brand-accent"></i>
+            </div>
+
+            <!-- LOGO -->
+            <img src="安澤健康顧問%20Anzecare%20Health.png" alt="安澤健康顧問 Anzecare Health" class="h-11 md:h-13 mx-auto mb-2 relative z-10 object-contain">
+            
+            <p class="text-brand font-bold tracking-widest mb-1 text-base md:text-lg relative z-10">【安澤健康守護】</p>
+            <h1 class="text-2xl md:text-3.5xl font-black text-brand leading-tight relative z-10">
+                幫心愛的相機調好焦距<br>
+                <span class="text-xl md:text-2.5xl mt-1.5 block text-gray-700 font-bold">陪你一起啟動雙眼放鬆術，找回職場的<span class="gradient-text">清晰視界</span></span>
+            </h1>
+        </header>
+
+        <!-- 內容區 -->
+        <main class="p-5 md:p-8 space-y-5 print-p-small">
+
+            <!-- 我們的身體發生了什麼事？ -->
+            <section class="space-y-3">
+                <div class="flex items-center gap-3">
+                    <div class="bg-brand text-white w-9 h-9 rounded-full flex items-center justify-center text-lg shadow-md shrink-0">
+                        <i class="fa-solid fa-circle-question"></i>
+                    </div>
+                    <h2 class="text-xl md:text-2xl font-bold text-gray-800">我們的身體發生了什麼事？</h2>
+                </div>
+                
+                <p class="text-gray-700 leading-relaxed text-base md:text-lg font-medium print-text-large">
+                    盯了一整天螢幕的雙眼，是不是正微微發脹、連帶著太陽穴也隱隱作痛？如果把雙眼比喻為兩台精密、連動的<strong>「全自動變焦相機」</strong>，長時間的近距離對焦就是讓「相機」疲累求救的原因：
+                </p>
+
+                <div class="grid md:grid-cols-3 gap-4 print-gap-small">
+                    <!-- 近視卡片 -->
+                    <div class="bg-amber-50/80 border-t-4 border-amber-500 p-4 rounded-b-xl shadow-sm print-p-small">
+                        <div class="flex items-center gap-2 mb-1 text-amber-800">
+                            <i class="fa-solid fa-crop-simple text-xl"></i>
+                            <h3 class="text-base font-bold">近視（微距模式卡住了）</h3>
+                        </div>
+                        <p class="text-gray-700 text-sm leading-relaxed font-medium print-text-large">
+                            長時間近看螢幕，眼球內調焦的<strong>睫狀肌彈簧</strong>被迫持續拉緊而疲乏。相機習慣了「微距模式」，看遠方時無法順利放鬆，畫面自然就變得霧濛濛。
+                        </p>
+                    </div>
+
+                    <!-- 老花卡片 -->
+                    <div class="bg-emerald-50/80 border-t-4 border-emerald-500 p-4 rounded-b-xl shadow-sm print-p-small">
+                        <div class="flex items-center gap-2 mb-1 text-emerald-800">
+                            <i class="fa-solid fa-arrows-spin text-xl"></i>
+                            <h3 class="text-base font-bold">老花（自動變焦成熟了）</h3>
+                        </div>
+                        <p class="text-gray-700 text-sm leading-relaxed font-medium print-text-large">
+                            隨著經驗累積，相機的<strong>水晶體鏡頭</strong>會稍微失去彈性。這不是變老，而是成熟的印記。當近距離看手機切換變慢、需拿遠看才清晰時，就代表需要專屬的「近用外掛」了。
+                        </p>
+                    </div>
+
+                    <!-- 視差卡片 -->
+                    <div class="bg-blue-50/80 border-t-4 border-blue-500 p-4 rounded-b-xl shadow-sm print-p-small">
+                        <div class="flex items-center gap-2 mb-1 text-blue-800">
+                            <i class="fa-solid fa-layer-group text-xl"></i>
+                            <h3 class="text-base font-bold">雙眼視差（規格不合）</h3>
+                        </div>
+                        <p class="text-gray-700 text-sm leading-relaxed font-medium print-text-large">
+                            當左右眼度數落差太大，兩台相機拍出的照片一清一楚。這會使大腦的<strong>影像處理器</strong>拼命超頻工作，試圖融合不對稱照片，時間久了極易頭痛與頭暈。
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 核心生活處方 -->
+            <section class="space-y-3">
+                <div class="flex items-center gap-3">
+                    <div class="bg-brand-accent text-white w-9 h-9 rounded-full flex items-center justify-center text-lg shadow-md">
+                        <i class="fa-solid fa-wand-magic-sparkles"></i>
+                    </div>
+                    <h2 class="text-xl md:text-2xl font-bold text-gray-800">核心生活處方：三個護眼小魔法，我們一起練習！</h2>
+                </div>
+
+                <div class="grid md:grid-cols-3 gap-4 print-gap-small">
+                    <!-- 20-20-20 -->
+                    <div class="bg-white p-4 rounded-2xl shadow-sm border border-gray-100 flex flex-col justify-between hover:-translate-y-0.5 transition duration-300 print-p-small">
+                        <div>
+                            <div class="bg-emerald-50 text-emerald-600 w-11 h-11 mx-auto rounded-full flex items-center justify-center text-xl mb-2">
+                                <i class="fa-solid fa-clock"></i>
+                            </div>
+                            <h3 class="text-lg font-bold text-gray-800 text-center mb-1">👁 「20-20-20」眨眼術</h3>
+                            <p class="text-gray-700 text-sm md:text-base leading-relaxed font-medium print-text-large">
+                                <strong>定時釋放壓力：</strong>每看螢幕 <strong>20 分鐘</strong>，將視線移開看向 <strong>20 英呎（約 6 公尺）</strong>遠的風景或綠植，專注凝視 <strong>20 秒</strong>。輕輕拉開睫狀肌，讓相機歸零放鬆。
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- 光影微調 -->
+                    <div class="bg-white p-4 rounded-2xl shadow-sm border border-gray-100 flex flex-col justify-between hover:-translate-y-0.5 transition duration-300 print-p-small">
+                        <div>
+                            <div class="bg-amber-50 text-amber-600 w-11 h-11 mx-auto rounded-full flex items-center justify-center text-xl mb-2">
+                                <i class="fa-solid fa-desktop"></i>
+                            </div>
+                            <h3 class="text-lg font-bold text-gray-800 text-center mb-1">🖥 環境「光影微調」</h3>
+                            <p class="text-gray-700 text-sm md:text-base leading-relaxed font-medium print-text-large">
+                                <strong>黃金距離：</strong>螢幕與眼睛保持 <strong>50 到 70 公分</strong>（一條手臂長），系統字體放大不瞇眼。確保桌面光線均勻以防反光，調好最適光圈、拍照不吃力。
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- 光學外掛 -->
+                    <div class="bg-white p-4 rounded-2xl shadow-sm border border-gray-100 flex flex-col justify-between hover:-translate-y-0.5 transition duration-300 print-p-small">
+                        <div>
+                            <div class="bg-blue-50 text-blue-600 w-11 h-11 mx-auto rounded-full flex items-center justify-center text-xl mb-2">
+                                <i class="fa-solid fa-glasses"></i>
+                            </div>
+                            <h3 class="text-lg font-bold text-gray-800 text-center mb-1">👓 配對專屬「光學外掛」</h3>
+                            <p class="text-gray-700 text-sm md:text-base leading-relaxed font-medium print-text-large">
+                                <strong>拒絕將就：</strong>千萬別隨便買現成眼鏡或遷就度數。找專業驗光師配戴度數精準的眼鏡，就像為相機裝上客製濾鏡，大腦再也不需要天天超頻工作。
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 建議就醫與諮詢管道 -->
+            <section class="grid md:grid-cols-2 gap-4 pt-1 print-gap-small">
+                <!-- 建議就醫科別 -->
+                <div class="bg-gray-50 p-4 rounded-2xl border border-gray-200 flex flex-col justify-center print-p-small">
+                    <h3 class="text-base md:text-lg font-bold text-gray-800 mb-1.5 flex items-center gap-2">
+                        <i class="fa-solid fa-stethoscope text-brand"></i> 建議就醫 / 追蹤科別
+                    </h3>
+                    <p class="text-gray-600 text-xs md:text-sm mb-2 leading-tight">
+                        若視力短時間內大幅度改變、看東西出現扭曲變形、或者眼壓高到想吐，請不要硬撐，建議盡快預約：
+                    </p>
+                    <div class="flex flex-wrap gap-1.5">
+                        <span class="bg-brand text-white px-3 py-1 rounded-full text-sm font-semibold shadow-sm">眼科</span>
+                    </div>
+                </div>
+
+                <!-- 安心諮詢管道 -->
+                <div class="bg-brand text-white p-4 rounded-2xl shadow-lg relative overflow-hidden print-p-small">
+                    <div class="absolute -right-4 -bottom-4 opacity-10">
+                        <i class="fa-solid fa-comments text-7xl"></i>
+                    </div>
+                    <h3 class="font-bold mb-1 flex items-center gap-2 relative z-10 text-base md:text-lg">
+                        <i class="fa-solid fa-heart-circle-check"></i> 安澤一直當你的清澈雙眸
+                    </h3>
+                    <p class="text-brand-light text-sm md:text-base leading-relaxed relative z-10 font-medium print-text-large">
+                        我是您的臨場服務護理師，隨時都在。工作累了、眼睛酸了，歡迎來找我聊天或閉目養神 10 分鐘，我們一起找回明亮視野！
+                    </p>
+                </div>
+            </section>
+
+        </main>
+
+        <!-- 頁尾/免責聲明 -->
+        <footer class="bg-gray-100 py-3 px-6 text-center border-t border-gray-200 flex flex-col items-center">
+            <!-- 頁尾 LOGO -->
+            <img src="安澤健康顧問%20Anzecare%20Health.png" alt="安澤健康顧問 Anzecare Health" class="h-8 md:h-9 mb-2 object-contain opacity-75">
+            
+            <p class="text-xs md:text-sm text-gray-600 flex items-center justify-center gap-2 font-medium">
+                <i class="fa-solid fa-triangle-exclamation"></i>
+                免責聲明：本單張僅供健康衛教參考，具體診斷、用藥與治療請遵照醫囑。
+            </p>
+            <p class="text-xs text-gray-400 mt-1">&copy; 安澤健康顧問 Anzecare Health Consulting</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>
